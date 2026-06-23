@@ -1,1 +1,1 @@
-console.log('Hello!');
+// Application entry point
