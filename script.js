@@ -1,1 +1,3 @@
-console.log('Hello!');
+import { initPage } from './shared/page-init.js';
+
+initPage();
